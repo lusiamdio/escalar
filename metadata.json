@@ -1,0 +1,6 @@
+{
+  "name": "Escalar - Consultoria de RH",
+  "description": "Website oficial da Escalar - Consultoria em Gestão de Recursos Humanos em Angola. Soluções estratégicas em recrutamento, formação, gestão de desempenho e consultoria de RH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
